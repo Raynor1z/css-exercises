@@ -1,0 +1,11 @@
+font {
+    font-family:'Times New Roman', Times, serif;
+}
+
+
+div {
+    background: red;
+    color: white;
+    font-size: 35px;
+    text-align: center;
+}
