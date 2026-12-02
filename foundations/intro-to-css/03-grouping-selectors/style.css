@@ -1,1 +1,12 @@
 /* Add CSS Styling */
+.yellow-background,
+.button-text {
+    font-family: "Helvetica", "Times new Roman", sans-serif;
+    background-color: yellow;
+}
+
+.black-background,
+.button-text {
+    background-color: black;
+    color: white;
+}
